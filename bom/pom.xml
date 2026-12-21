@@ -33,15 +33,15 @@
     <!-- Third-party libraries not managed by Spring Boot / Spring Cloud (ADR-000) -->
     <resilience4j.version>2.4.0</resilience4j.version>
     <archunit.version>1.5.1</archunit.version>
-    <wiremock.version>3.13.2</wiremock.version>
+    <wiremock.version>3.13.3</wiremock.version>
     <blockhound.version>1.0.18.RELEASE</blockhound.version>
     <velocity.version>2.4.1</velocity.version>
     <mvel.version>2.6.0.Final</mvel.version>
     <commons-jexl.version>3.7.1</commons-jexl.version>
-    <rest-assured.version>6.3.0</rest-assured.version>
+    <rest-assured.version>7.0.1</rest-assured.version>
     <testng.version>7.12.0</testng.version>
-    <allure.version>3.1.1</allure.version>
-    <gatling.version>3.16.0</gatling.version>
+    <allure.version>3.2.0</allure.version>
+    <gatling.version>3.17.0</gatling.version>
   </properties>
 
   <dependencyManagement>
